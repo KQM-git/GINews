@@ -1102,6 +1102,54 @@ After the Version 7.2 update, a new Elite (4-Star) Set Catalog "Drifting with th
 
 -----
 
+# [The “Long Night” Web Event Is Now Live! Pre-Register for the New Version and Collect “Silhouettes of the Long Night” From All Seven Nations to Obtain Primogems ×120!](archive/22023.md)
+## "Long Night" — Genshin Impact Web Event Now Available!
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/11/30/1cfbf849463e6454c765d4a8976774d4_5731592269549850896_transformed.jpg)
+
+The new limited-time web event "Long Night" is now available.
+
+[>> Click to Take Part in Event <<](https://act.hoyoverse.com/ys/event/ys73preview7dlgjw/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261204preview&authkey_ver=1&utm_source=ingame&utm_medium=notice)
+
+〓Event Duration〓
+
+2026/12/04 – <t class="t_gl" contenteditable="false">2026/12/15 23:59</t>
+
+*Rewards cannot be claimed after the event ends. Please claim them in time.
+
+〓Eligibility〓
+
+Travelers who have reached Adventure Rank 1 or above can participate in this event.
+
+〓Event Description and Rewards〓
+
+1. During the event period, complete the corresponding tasks to obtain random "Silhouettes of the Long Night." Visit the page to learn more.
+
+2. Consume "Silhouettes of the Long Night" to light up the corresponding Silhouettes and earn Primogems. Light up all "Silhouettes of the Long Night" to earn additional Primogems.
+
+*There may be a lag in the data collection process. If the quest progress is not updated, please refresh the page or wait patiently.
+
+〓Rules for Obtaining and Sharing "Silhouettes of the Long Night"〓
+
+※ Guarantee Mechanic for "Silhouettes of the Long Night"
+
+If you obtain duplicate "Silhouettes of the Long Night" twice in a row, your third Silhouette is guaranteed to be one you haven't obtained yet.
+
+※ Sharing Mechanic for "Silhouettes of the Long Night"
+
+Each Traveler can claim one Silhouette shared by another Traveler per day.
+
+〓Event Notes〓
+
+Please log in to the event using your HoYoverse Account and select your corresponding character in Genshin Impact to take part. This will ensure that your rewards can be sent and claimed correctly.
+
+After the event ends, you will no longer be able to take part and claim the rewards, so remember to take part in time.
+
+The in-game rewards will be distributed via in-game mail. The mail will expire after 30 days, so don't forget to claim the rewards in time.
+
+This web event is provided purely for entertainment. The content of the event does not represent any actual story or settings in the game. It is not indicative of any related gameplay features in Genshin Impact.
+
+-----
+
 # [HoYoLAB Community "Daily Check-In" Feature](archive/22065.md)
 ## Daily Check-In Feature
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2022/12/06/d15f6c61e1d3d62d5e269360aaef7285_3515093605882829658.png)
