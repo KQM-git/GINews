@@ -626,6 +626,36 @@ Fixes an issue whereby, under certain circumstances, the Support Card "Overloade
 
 -----
 
+# ["A Study in Divergence" Event: Difference Check Challenge](archive/22044.md)
+## A Study in Divergence
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/03/0f02ca5312abd38f05d2d0142f6dcaad_8772580555059843944_transformed.jpg)
+
+〓Event Rewards〓
+
+![img](https://sdk.hoyoverse.com/upload/ann/2026/11/13/2e555056972a13c32b46d9938c1360f8_5881404011250748817_transformed.png)
+
+〓Event Duration〓
+
+<t class="t_lc" contenteditable="false">2026/12/18 10:00</t> – <t class="t_lc" contenteditable="false">2026/12/28 03:59</t>
+
+〓Eligibility〓
+
+Adventure Rank 20 or above
+
+And complete Archon Quest Prologue: Act III "Song of the Dragon and Freedom"
+
+※ Complete the Archon Quest Chapter VII: Act VIII "The World She Loves" and the World Quest "The Long-Failed 'Graph Adversarial Technology'" first to get the best experience from this event.
+
+〓Event Details〓
+
+● During the event, Travelers will put their observation skills to the test using a specially designed Kamera. Rotate the view and zoom in or out to examine both the 3D Intended and Divergent Scenes from different angles and spot the differences between them.
+
+● Find all 7 differences in each stage to complete the challenge and claim the corresponding rewards.
+
+● There are a total of 5 stages and a new stage will be unlocked each day for the first 5 days of the event.
+
+-----
+
 # ["Contest Season" Season Opening Announcement](archive/22055.md)
 ## Contest Season
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/02/ab189dab91079c9f3027170b88cd13b7_654223192199728855_transformed.jpg)
@@ -681,6 +711,50 @@ After awakening your Miliastra Wonderland Manekin
 ● Before claiming your first component of the "Frostline Carver" Manekin Cosmetics Set, you may freely switch between available set rewards. Once you've claimed any component of the set, your choice will be locked and cannot be changed.
 
 ※ The Manekin Cosmetics Set "Frostline Carver" will be available for a limited time in the Miliastra Shop after Version 7.3 ends. Please visit the Miliastra Shop for more details.
+
+-----
+
+# [Web Event "Winter Nears Its End" Now Online: Take Part to Obtain Primogems and Other Rewards](archive/22076.md)
+## "Winter Nears Its End" — Genshin Impact Web Event Now Available!
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/10/0d86b649e7a78708f369ff1127fd9be1_6950817887438915199_transformed.jpg)
+
+The new limited-time web event "Winter Nears Its End" is now available.
+
+[>> Click to Take Part in Event <<](https://act.hoyoverse.com/ys/event/e20261216invite-1ng2vj/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216snezhnaya&authkey_ver=1&utm_source=ingame&utm_medium=notice)
+
+〓Event Duration〓
+
+2026/12/16 – <t class="t_gl" contenteditable="false">2026/12/29 23:59</t>
+
+*Rewards cannot be claimed after the event ends. Please claim them in time.
+
+〓Eligibility〓
+
+Travelers who have reached Adventure Rank 1 or above can participate in this event.
+
+〓Event Description and Rewards〓
+
+During the event period, Travelers can complete the web event missions in the "Prepare for Battle," "Battle Rally," and "Exclusive Missions" sections to earn Primogems and Supply Vouchers. Use these Supply Vouchers to take part in the prize draw for even more rewards!
+
+1. Prepare for Battle: Earn up to Supply Voucher ×10. See the event page for details.
+
+2. Battle Rally: Earn up to Supply Voucher ×25. See the event page for details.
+
+3. Exclusive Missions: Available only to newly registered and returning Travelers. Complete the missions to earn up to Supply Voucher ×14 and Primogems ×20. See the event page for details.
+
+*There may be a lag in the data collection process. If the quest progress is not updated, please refresh the page or wait patiently.
+
+〓Event Notes〓
+
+Please log in to the event using your HoYoverse Account and select your corresponding character in Genshin Impact to take part. This will ensure that your rewards can be sent and claimed correctly.
+
+After the event ends, you will no longer be able to take part and claim the rewards, so remember to take part in time.
+
+The in-game rewards will be distributed via in-game mail. The mail will expire after 30 days, so don't forget to claim the rewards in time.
+
+This web event is provided purely for entertainment. The content of the event does not represent any actual story or settings in the game. It is not indicative of any related gameplay features in Genshin Impact.
+
+This event is available on the Asia, Europe, America, TW, HK, and MO servers.
 
 -----
 
