@@ -784,6 +784,46 @@ Manekin Cosmetic "Galaxy Wanderer" Manekina Cosmetic "Galaxy Wanderer" | ^
 
 -----
 
+# ["Miliastra Wonderland Creator Contest: Where Stars Meet" Is Now Open!](archive/22061.md)
+## "Miliastra Wonderland Creator Contest: Where Stars Meet" Is Now Open!
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/15/3cb1b60b9fe7e78d16f5a5d3b0f604be_7083201621004988374_transformed.jpg)
+
+The "Miliastra Wonderland Creator Contest: Where Stars Meet" is now open! Set your creativity in motion in the Miliastra Sandbox, then publish a Wonderland that meets the contest requirements for a chance to compete for a host of rewards, including "Creation Ticket No.1," Primogems, and more!
+
+[>> Click to Take Part in Event <<](https://act.hoyoverse.com/ys/event/e20261125creator-saldfk/index.html?game_biz=hk4e_global&sign_type=2&auth_appid=e20261216contribution&authkey_ver=1&utm_source=ingame&utm_medium=notice)
+
+〓Event Duration〓
+
+Creation & Submission Period: After the Version 7.3 update – <t class="t_gl" contenteditable="false">2027/01/18 11:59</t>.
+
+Judging Period: <t class="t_gl" contenteditable="false">2027/01/18 12:00</t> – <t class="t_gl" contenteditable="false">2027/02/26 10:59</t>.
+
+Results Announcement Period: Starts after the Judging Period ends and lasts for 7 calendar days.
+
+Please note that the judging period may be adjusted depending on the number of entries received. Any changes will be announced in advance.
+
+〓Eligibility〓
+
+(1) Be at least 18 years old and possess full civil capacity.
+
+(2) Have a Genshin Impact account, and have reached Craftsperson Level 2 or above in Miliastra Wonderland.
+
+(3) Have completed all required onboarding steps in the Craftspeople Center, and have enabled the monetization feature.
+
+Please refer to the official event page for the full eligibility requirements.
+
+〓Event Description〓
+
+The theme of this creation contest is "A Journey Shared," with the following requirements:
+
+"A Journey Shared" Theme Requirements: Wonderland stages must offer opportunities for social interaction, whether through playing together or asynchronous social features in single-player or multiplayer gameplay. Key criteria include how integral social interaction is to the gameplay and how creatively the social mechanics are designed. Wonderlands that make use of the "Asynchronous Interaction" feature will receive bonus points.
+
+Note: For more information on the "Asynchronous Interaction" feature, go to Craftspeople Center > Craftspeople Academy > Comprehensive Guide.
+
+Please refer to the official event page for the detailed event rules.
+
+-----
+
 # [Event Wish "Darkest Night Turns to Dawn" - Boosted Drop Rate for "Frostcrown Revival" Anastasya (Cryo)!](archive/22037.md)
 ## Event Wish "Darkest Night Turns to Dawn"
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/03/b6853f032fb09cb2b643964c18e80467_3774562794291537879_transformed.jpg)
