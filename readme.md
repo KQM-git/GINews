@@ -636,9 +636,21 @@ To ensure that all Travelers have the best-possible Genshin Impact experience, o
 
 〓Known Issues〓
 
-- In the December 18 update, the combat difficulty of the Sretomorozsk operation objective "Set Up Temporary Camps to Secure the Gains" and the Snezhnograd operation objective "Cover the Civilians as They Evacuate" in the "A Parting Gift" section of the Archon Quest "To a Dawn Unstained" will be reduced.
+After the Version 7.3 update, certain vivo devices may display abnormal black borders while running the game. Travelers experiencing this issue can temporarily resolve it by swiping inward from the left edge of the screen to open the game sidebar, then navigating to Ultra Game Mode > Game tools > Game Super Resolution and selecting Original quality. (If the game sidebar is not enabled, go to the device's Settings and enable Ultra Game Mode, then turn on the "Swipe sideways to bring up" option.)
 
-- After the Version 7.3 update, certain vivo devices may display abnormal black borders while running the game. Travelers experiencing this issue can temporarily resolve it by swiping inward from the left edge of the screen to open the game sidebar, then navigating to Ultra Game Mode > Game tools > Game Super Resolution and selecting Original quality. (If the game sidebar is not enabled, go to the device's Settings and enable Ultra Game Mode, then turn on the "Swipe sideways to bring up" option.)
+〓<t class="t_gl" contenteditable="false">2026/12/18 11:50</t> Update Details〓
+
+- Reduces the combat difficulty of the operations "Set Up Temporary Camps to Secure the Gains" in Sretomorozsk and "Cover the Civilians as They Evacuate" in Snezhnograd during the "A Parting Gift" part of the Archon Quest "To a Dawn Unstained."
+
+- Fixes a typo in a specific skill name in the Archon Quest "The World She Loves" in the Simplified Chinese and Traditional Chinese versions of the game.
+
+- Fixes an issue whereby, under certain circumstances, the game may occasionally crash during operations such as "Escort the Train Carrying the Knave to Byaroza Station" in the "A Parting Gift" part of the Archon Quest "To a Dawn Unstained."
+
+- Fixes an issue on HarmonyOS devices whereby in the Domain during "Beneath the Pale Star's Radiance" of the Archon Quest "The World She Loves," the weapon effects of the character "Anastasya" would be partially missing and there was a small chance that the game would crash abnormally.
+
+- Fixes an issue on certain Android devices whereby in the Domain during "Beneath the Pale Star's Radiance" of the Archon Quest "The World She Loves," the weapon effects of the character "Anastasya" would be partially missing.
+
+Travelers affected by the above issues can log out via the Paimon Menu by selecting "Exit to Login Interface" and close the game, then log in again to resolve the issues.
 
 -----
 
