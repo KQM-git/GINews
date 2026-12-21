@@ -636,6 +636,8 @@ To ensure that all Travelers have the best-possible Genshin Impact experience, o
 
 〓Known Issues〓
 
+- After the Version 7.3 update, the duration of the ending animation when the character "Mitya" performs a special Charged Attack would be abnormal. This issue will be fixed in a future update.
+
 - Currently, under certain circumstances, the "Celestia" model can appear abnormally in certain areas, such as the "Serenitea Pot," "Zapolyarny Palace," and "Spiral Abyss," after completing the Version 7.3 Archon Quest "The World She Loves." This issue will be fixed in a future update.
 
 - After the Version 7.3 update, certain vivo devices may display abnormal black borders while running the game. Travelers experiencing this issue can temporarily resolve it by swiping inward from the left edge of the screen to open the game sidebar, then navigating to Ultra Game Mode > Game tools > Game Super Resolution and selecting Original quality. (If the game sidebar is not enabled, go to the device's Settings and enable Ultra Game Mode, then turn on the "Swipe sideways to bring up" option.)
