@@ -1,3 +1,87 @@
+# [Event Wish "Angel's Reverie" - Boosted Drop Rate for "Clamor Within" Nicole (Pyro)!](archive/22047.md)
+## Event Wish "Angel's Reverie"
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/22/501ec2873bfc63395c4078bf750a7159_3486184585341043023_transformed.jpg)
+
+Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat!
+
+〓Event Wish Details〓
+
+Event Wish Duration | Promotional Character (5-Star) | Featured Characters (4-Star)
+--- | --- | ---
+<t class="t_lc" contenteditable="false">2027/01/05 18:00</t> — <t class="t_lc" contenteditable="false">2027/01/26 14:59</t> | "Clamor Within" Nicole (Pyro) | "Childlike Dreams Cherished" Prune (Anemo)
+^ | ^ | "Protector From Afar" Thoma (Pyro)
+^ | ^ | "Chivalric Blossom" Noelle (Geo)
+
+● During this event wish, the event-exclusive 5-star character "Clamor Within" Nicole (Pyro) will receive a huge drop-rate boost!
+
+● During this event wish, the 4-star characters "Childlike Dreams Cherished" Prune (Anemo), "Protector From Afar" Thoma (Pyro), and "Chivalric Blossom" Noelle (Geo) will receive a huge drop-rate boost!
+
+※ Of the above characters, the event-exclusive character will not be available in the standard wish "Wanderlust Invocation."
+
+※ This is for "Character Event Wish." The wish guarantee count for "Character Event Wish" and "Character Event Wish-2" is shared, and is accumulated between both "Character Event Wish" and "Character Event Wish-2." This wish guarantee count is independent of the guarantee counts of other types of wishes.
+
+※ The "Test Run" trial event will be open during this event wish. Travelers may use fixed lineups containing the selected trial characters to enter specific stages and test them out. Travelers that complete the challenges will receive the corresponding rewards!
+
+※ For more information, go to the Wish screen and select Details in the bottom-left corner.
+
+-----
+
+# [Event Wish "The Northerly Wind's Song of Triumph" - Boosted Drop Rate for "Knight of Boreas" Varka (Anemo)!](archive/22046.md)
+## Event Wish "The Northerly Wind's Song of Triumph"
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/22/dd04f1d069b22f11a683ef796852a9ed_7210029098932377280_transformed.jpg)
+
+Travelers, stock up on weapons and characters in the event wish to make your party stronger in combat!
+
+〓Event Wish Details〓
+
+Event Wish Duration | Promotional Character (5-Star) | Featured Characters (4-Star)
+--- | --- | ---
+<t class="t_lc" contenteditable="false">2027/01/05 18:00</t> — <t class="t_lc" contenteditable="false">2027/01/26 14:59</t> | "Knight of Boreas" Varka (Anemo) | "Childlike Dreams Cherished" Prune (Anemo)
+^ | ^ | "Protector From Afar" Thoma (Pyro)
+^ | ^ | "Chivalric Blossom" Noelle (Geo)
+
+● During this event wish, the event-exclusive 5-star character "Knight of Boreas" Varka (Anemo) will receive a huge drop-rate boost!
+
+● During this event wish, the 4-star characters "Childlike Dreams Cherished" Prune (Anemo), "Protector From Afar" Thoma (Pyro), and "Chivalric Blossom" Noelle (Geo) will receive a huge drop-rate boost!
+
+※ Of the above characters, the event-exclusive character will not be available in the standard wish "Wanderlust Invocation."
+
+※ This is for "Character Event Wish-2." The wish guarantee count for "Character Event Wish" and "Character Event Wish-2" is shared, and is accumulated between both "Character Event Wish" and "Character Event Wish-2." This wish guarantee count is independent of the guarantee counts of other types of wishes.
+
+※ The "Test Run" trial event will be open during this event wish. Travelers may use fixed lineups containing the selected trial characters to enter specific stages and test them out. Travelers who complete the challenges will receive the corresponding rewards!
+
+※ For more information, go to the Wish screen and select Details in the bottom-left corner.
+
+-----
+
+# [Event Wish "Epitome Invocation" - Boosted Drop Rate for Angelos' Heptades (Catalyst) and Gest of the Mighty Wolf (Claymore)!](archive/22048.md)
+## Event Wish "Epitome Invocation"
+![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/22/2977028de62b1468a130607e364eb9fd_8936325215809275826_transformed.jpg)
+
+Travelers, stock up on weapons and characters in "Epitome Invocation" to make your party stronger in combat!
+
+〓Event Wish Details〓
+
+Event Wish Duration | Promotional Weapons (5-Star) | Featured Weapons (4-Star)
+--- | --- | ---
+<t class="t_lc" contenteditable="false">2027/01/05 18:00</t> — <t class="t_lc" contenteditable="false">2027/01/26 14:59</t> | Angelos' Heptades (Catalyst)  Gest of the Mighty Wolf (Claymore) | The Alley Flash (Sword)
+^ | ^ | Wine and Song (Catalyst)
+^ | ^ | Alley Hunter (Bow)
+^ | ^ | Favonius Greatsword (Claymore)
+^ | ^ | Dragon's Bane (Polearm)
+
+● During this event wish, the event-exclusive 5-star weapons Angelos' Heptades (Catalyst) and Gest of the Mighty Wolf (Claymore) will receive a huge drop-rate boost!
+
+● During this event wish, the event-exclusive 4-star weapons The Alley Flash (Sword), Wine and Song (Catalyst), and Alley Hunter (Bow) as well as the 4-star weapons Favonius Greatsword (Claymore) and Dragon's Bane (Polearm) will receive a huge drop-rate boost!
+
+● During this event wish, use Epitomized Path to chart a course towards a promotional 5-star weapon, such as Angelos' Heptades (Catalyst) or Gest of the Mighty Wolf (Claymore). For more information on Epitomized Path, go to the Wish screen and select Details in the bottom-left corner.
+
+※ Of the above weapons, the event-exclusive weapons will not be available in the standard wish "Wanderlust Invocation."
+
+※ For more information, go to the Wish screen and select Details in the bottom-left corner.
+
+-----
+
 # [Version 7.3 "The World She Loves" Update Details](archive/22090.md)
 ## Version 7.3 Update Details
 ![Banner](https://sdk.hoyoverse.com/upload/ann/2026/12/08/c31233b6780c3a5a1b8a82450f122ef9_3013846325047207054_transformed.jpg)
