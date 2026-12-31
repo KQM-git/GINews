@@ -638,6 +638,10 @@ To ensure that all Travelers have the best-possible Genshin Impact experience, o
 
 After the Version 7.3 update, certain vivo devices may display abnormal black borders while running the game. Travelers experiencing this issue can temporarily resolve it by swiping inward from the left edge of the screen to open the game sidebar, then navigating to Ultra Game Mode > Game tools > Game Super Resolution and selecting Original quality. (If the game sidebar is not enabled, go to the device's Settings and enable Ultra Game Mode, then turn on the "Swipe sideways to bring up" option.)
 
+〓<t class="t_gl" contenteditable="false">2026/12/31 11:15</t> Update Details〓
+
+Updates resources related to subsequent events.
+
 〓<t class="t_gl" contenteditable="false">2026/12/24 16:15</t> Update Details〓
 
 - Fixes an issue whereby, under certain circumstances, the path could be unexpectedly blocked during the "Pursue Drogin" objective of the World Quest "Beasts in a Cage," preventing further quest progress.
